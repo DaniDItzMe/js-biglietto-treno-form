@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js-biglietto-treno-form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="full-container bg-primary py-3">
+        <h1 class="text-center text-white">Calcolo biglietto del treno</h1>
+    </div>  
+
+    <div class="container my-5 px-4">
+        <form action="" class="mt-5 needs-validation" novalidate>
+
+            <div class="row">
+                <div class="mb-3 col-sm-12 col-md-6">
+                    <label for="km-field" class="form-label">Km</label>
+                    <input type="number" class="form-control" id="km-field" placeholder="Inserire i chilometri da percorrere" required step="any" min="0.1">
+                    <div class="invalid-feedback">
+                    Please fill in this field correctly!
+                    </div>  
+                </div>
+                
+                <div class="mb-3 col-sm-12 col-md-6">
+                    <label for="km-field" class="form-label">Età</label>
+                    <input type="number" class="form-control" id="age-field" placeholder="Inserire l'età del passeggero" required step="1" min="1">
+                    <div class="invalid-feedback">
+                    Please fill in this field correctly!
+                    </div>
+                </div>
+            </div>
+
+            <div class="row text-center align-items-center">
+                <button type="submit" class="btn btn-primary col-sm-12 col-md-auto mx-auto">Calcola il prezzo del biglietto</button>
+            </div>
+        </form>
+
+        <div class="row d-none mt-5 align-items-center text-center fade" id="info">
+            <div class="col-12 mb-3">
+                <h2>Riepilogo</h2>
+            </div>
+            <div class="col-md-6 col-sm-12">
+                <p class="rounded bg-secondary text-white py-2"><span>Chilometri da percorrere: </span><span id="km-display"></span><span> km</span></p>
+            </div>
+            <div class="col-md-6 col-sm-12">
+                <p class="rounded bg-secondary text-white py-2"><span>Età del passeggero: </span><span id="age-display"></span><span> anni</span></p>
+            </div>
+            <div class="col-12">
+                <p class="rounded fs-4 fw-bold bg-success text-white py-2"><span>Prezzo finale: </span><span id="price-display"></span><span> €</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/formValidation.js"></script>
+</body>
+</html>
